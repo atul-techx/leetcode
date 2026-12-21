@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/atul-techx/leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/atul-techx/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/atul-techx/leetcode/tree/master/0014-longest-common-prefix) |
+| [0075-sort-colors](https://github.com/atul-techx/leetcode/tree/master/0075-sort-colors) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/atul-techx/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atul-techx/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/atul-techx/leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/atul-techx/leetcode/tree/master/0075-sort-colors) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atul-techx/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/atul-techx/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/atul-techx/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/atul-techx/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0075-sort-colors](https://github.com/atul-techx/leetcode/tree/master/0075-sort-colors) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/atul-techx/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/atul-techx/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/atul-techx/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -394,4 +397,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/atul-techx/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/atul-techx/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/atul-techx/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
