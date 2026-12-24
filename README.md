@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/atul-techx/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/atul-techx/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/atul-techx/leetcode/tree/master/0013-roman-to-integer) |
+| [0319-bulb-switcher](https://github.com/atul-techx/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/atul-techx/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atul-techx/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/atul-techx/leetcode/tree/master/1201-ugly-number-iii) |
@@ -415,4 +416,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/atul-techx/leetcode/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/atul-techx/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
